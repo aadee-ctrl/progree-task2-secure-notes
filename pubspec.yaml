@@ -1,0 +1,14 @@
+name: secure_notes
+description: Notes app with CRUD on an AES-256 encrypted SQLite database.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite_sqlcipher: ^3.1.0+1
+  flutter_secure_storage: ^9.2.2
+  path: ^1.9.0
+flutter:
+  uses-material-design: true
